@@ -1,0 +1,30 @@
+{
+  "name": "video-learn",
+  "version": "1.0.0",
+  "description": "Turn YouTube videos into structured AI knowledge. Download, transcribe, and distill expert content into reusable skill files or reference documents.",
+  "author": "Marcus",
+  "repository": "https://github.com/marcusbuildsthings-droid/video-learn",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "video",
+    "learning",
+    "transcription",
+    "whisper",
+    "knowledge",
+    "skills"
+  ],
+  "dependencies": {
+    "cli": ["yt-dlp", "ffmpeg", "jq", "curl"],
+    "api": ["openai"]
+  },
+  "install": {
+    "brew": ["yt-dlp", "ffmpeg", "jq"]
+  },
+  "env": {
+    "OPENAI_API_KEY": {
+      "required": true,
+      "description": "OpenAI API key for Whisper transcription and GPT structuring"
+    }
+  }
+}
